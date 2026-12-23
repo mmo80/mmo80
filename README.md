@@ -3,7 +3,7 @@
 ### 🔭 My Projects<br>
 #### <a href="https://todava.io"><img src="https://raw.githubusercontent.com/mmo80/mmo80/main/todava.svg" height="24" align="absmiddle" alt="Todava logo"></a> [Todava](https://todava.io) <br>
 A manager for tasks, habits and goals that I designed and built from scratch. Live since August 2026.<br>
-It has a public API. MCP and CLI support is coming soon.<br>
+It has a public API. Coming soon: MCP and CLI support, and apps for Android and iOS.<br>
 .NET 10, event sourcing with Marten, PostgreSQL, React 19 and TypeScript.
 
 #### [Alpaca WebUI](https://github.com/mmo80/alpaca-webui) <br>
