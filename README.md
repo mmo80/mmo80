@@ -1,7 +1,7 @@
 # Hi there, and Welcome! 👋
 
 ### 🔭 My Projects<br>
-#### [Todava](https://todava.io) <br>
+#### <a href="https://todava.io"><img src="https://raw.githubusercontent.com/mmo80/mmo80/main/todava.svg" height="24" align="absmiddle" alt="Todava logo"></a> [Todava](https://todava.io) <br>
 A manager for tasks, habits and goals that I designed and built from scratch. Live since August 2026.<br>
 It has a public API. MCP and CLI support is coming soon.<br>
 .NET 10, event sourcing with Marten, PostgreSQL, React 19 and TypeScript.
