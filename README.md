@@ -2,16 +2,16 @@
 
 ### 🔭 My Projects<br>
 #### <a href="https://todava.io"><img src="https://raw.githubusercontent.com/mmo80/mmo80/main/todava.svg" height="24" align="absmiddle" alt="Todava logo"></a> [Todava](https://todava.io) <br>
-A manager for tasks, habits and goals that I designed and built from scratch. Live since August 2026.<br>
-It has a public API. Coming soon: MCP and CLI support, and apps for Android and iOS.<br>
-.NET 10, event sourcing with Marten, PostgreSQL, React 19 and TypeScript.
+A task, habit and goal manager I designed and built from scratch, live since August 2026. You can use it in the browser or through its public API. MCP and CLI support is coming soon, and so are apps for Android and iOS.
+
+Built with .NET 10, Marten (event sourcing on PostgreSQL), React 19 and TypeScript.
 
 #### [Alpaca WebUI](https://github.com/mmo80/alpaca-webui) <br>
 ![GitHub top language](https://img.shields.io/github/languages/top/mmo80/alpaca-webui) ![Docker Pulls](https://img.shields.io/docker/pulls/forloopse/alpaca-webui) ![Stars](https://img.shields.io/github/stars/mmo80/alpaca-webui)
 
 
 ### 🔨 My Forgejo activity
-Since June 2026 I keep my own projects on a self-hosted Forgejo server, so the GitHub graph below looks quiet. This one updates every day.
+Since June 2026 my own projects live on a self-hosted Forgejo server, which is why my GitHub graph looks quiet. The graph here updates every day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mmo80/mmo80/heatmap/forgejo-dark.svg">
