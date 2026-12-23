@@ -1,9 +1,22 @@
 # Hi there, and Welcome! 👋
 
 ### 🔭 My Projects<br>
+#### [Todava](https://todava.io) <br>
+A manager for tasks, habits and goals that I designed and built from scratch. Live since August 2026.<br>
+It has a public API. MCP and CLI support is coming soon.<br>
+.NET 10, event sourcing with Marten, PostgreSQL, React 19 and TypeScript.
+
 #### [Alpaca WebUI](https://github.com/mmo80/alpaca-webui) <br>
 ![GitHub top language](https://img.shields.io/github/languages/top/mmo80/alpaca-webui) ![Docker Pulls](https://img.shields.io/docker/pulls/forloopse/alpaca-webui) ![Stars](https://img.shields.io/github/stars/mmo80/alpaca-webui)
 
+
+### 🔨 My Forgejo activity
+Since June 2026 I keep my own projects on a self-hosted Forgejo server, so the GitHub graph below looks quiet. This one updates every day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mmo80/mmo80/heatmap/forgejo-dark.svg">
+  <img alt="My Forgejo contribution graph for the last 12 months" src="https://raw.githubusercontent.com/mmo80/mmo80/heatmap/forgejo-light.svg">
+</picture>
 
 <h3>Things I code with</h3>
 <p>
