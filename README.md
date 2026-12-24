@@ -2,7 +2,7 @@
 
 ### 🔭 My Projects<br>
 #### <a href="https://todava.io"><img src="https://raw.githubusercontent.com/mmo80/mmo80/main/todava.svg" height="24" align="absmiddle" alt="Todava logo"></a> [Todava](https://todava.io) <br>
-A task, habit and goal manager I designed and built from scratch, live since August 2026. You can use it in the browser or through its public API. MCP and CLI support is coming soon, and so are apps for Android and iOS.
+A task, habit and goal manager I designed and built from scratch, live since August 2026. You can use it in the browser or through its public API, MCP server or CLI. On a phone, you can add it to your home screen as a PWA, so push notifications work too. Apps for Android and iOS are coming soon.
 
 Built with .NET 10, Marten (event sourcing on PostgreSQL), React 19 and TypeScript. Read more about the architecture, hosting and load tests on [forloop.se](https://forloop.se/#timeline-header-todava).
 
